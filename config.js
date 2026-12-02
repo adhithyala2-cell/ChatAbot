@@ -1,10 +1,9 @@
-// Paste your Firebase web app config here (Firebase console > Project settings > Your apps > Web).
-// These values are NOT secret: your Firestore security rules are what protect the data.
+// Firebase web app config for chatAbot (these values are not secret; the security rules protect the data).
 export const firebaseConfig = {
-  apiKey: 'PASTE_API_KEY',
-  authDomain: 'PASTE_PROJECT_ID.firebaseapp.com',
-  projectId: 'PASTE_PROJECT_ID',
-  storageBucket: 'PASTE_PROJECT_ID.appspot.com',
-  messagingSenderId: 'PASTE_SENDER_ID',
-  appId: 'PASTE_APP_ID',
+  apiKey: 'AIzaSyDoSSSSarNEoRZiwV3vF6Lk1hrb-lyRr2o',
+  authDomain: 'chatabot-ba6b6.firebaseapp.com',
+  projectId: 'chatabot-ba6b6',
+  storageBucket: 'chatabot-ba6b6.firebasestorage.app',
+  messagingSenderId: '1071255529181',
+  appId: '1:1071255529181:web:984e7693d0414186a79d34',
 };
